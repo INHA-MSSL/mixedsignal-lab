@@ -118,7 +118,6 @@ h3 { font-size: 1.125rem; }
 .paper-list { margin: 8px 0 0; padding-left: 1.25rem; }
 .patent-list .paper-list { margin-top: 16px; }
 .paper-list li + li { margin-top: 14px; }
-.paper-list strong { text-decoration: underline; text-underline-offset: 3px; }
 .paper-list .paper-link { color: inherit; text-decoration: none; }
 .paper-list .paper-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 .patent-list .paper-list li + li { margin-top: 8px; }

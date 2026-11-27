@@ -88,7 +88,7 @@ h3 { font-size: 1.125rem; }
 /* 홈 본문. News, Research 카드, Contact 영역에 공통 여백을 적용합니다. */
 .section { padding-block: clamp(36px, 5vw, 60px); border-top: 1px solid var(--line); }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 20px; }
-.section-heading a, .contact-panel a { color: var(--navy); font-weight: 700; }
+.section-heading a, .contact-panel a, .contact-panel .copy-phone { color: var(--navy); font-weight: 700; }
 .news { list-style: none; margin: 0; padding: 0; }
 .news li { padding-block: 13px; border-bottom: 1px solid var(--line); }
 .news li:first-child { border-top: 1px solid var(--line); }
@@ -192,6 +192,29 @@ body { overflow-anchor: none; }
 .professor-contact dd { margin: 0; overflow-wrap: anywhere; }
 .professor-contact a { text-decoration: none; }
 .professor-contact a:hover { text-decoration: underline; }
+.copy-phone { padding: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.copy-phone:hover, .copy-phone:focus-visible { text-decoration: underline; }
+.copy-notice {
+  position: fixed;
+  z-index: 101;
+  bottom: max(56px, env(safe-area-inset-bottom));
+  left: 50%;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, .88);
+  color: var(--navy);
+  box-shadow: 0 2px 12px rgba(16, 52, 90, .14);
+  font-size: .875rem;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 8px);
+  transition: opacity 400ms ease, transform 400ms ease;
+}
+.copy-notice.is-visible { opacity: 1; transform: translate(-50%, 0); }
+@media (prefers-reduced-motion: reduce) {
+  .copy-notice, .copy-notice.is-visible { transform: translateX(-50%); }
+  .copy-notice { transition: opacity 400ms ease !important; }
+}
 
 /* 학력·경력·수상 영역 */
 .professor-section { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 28px; padding-block: 36px; border-top: 1px solid var(--line); }
@@ -285,12 +308,12 @@ body { overflow-anchor: none; }
 .students-content .student-details dd.student-course { color: var(--navy); font-weight: 700; }
 
 
-/* 뉴스와 Contact의 이메일·전화번호는 평소 밑줄 숨김 */
-.news a, .contact-panel a:is([href^="mailto:"], [href^="tel:"]) { text-decoration: none; }
+/* 뉴스와 Contact 이메일은 평소 밑줄 숨김 */
+.news a, .contact-panel .contact-email { text-decoration: none; }
 
 /* 마우스 또는 키보드로 선택하면 밑줄 표시 */
 .news a:hover, .news a:focus-visible,
-.contact-panel a:is([href^="mailto:"], [href^="tel:"]):is(:hover, :focus-visible) { text-decoration: underline; }
+.contact-panel .contact-email:is(:hover, :focus-visible) { text-decoration: underline; }
 
 /* 페이지 이동 화살표 링크는 항상 밑줄 표시 */
 .section-heading a, .home-contact-directions { text-decoration: underline; }

@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Advanced Mixed-Signal Integrated Circuit Lab. | Inha University</title>
   <!-- styles.css는 모든 페이지의 디자인, menu.js는 드롭다운 닫기 동작을 담당합니다. -->
-  <link rel="stylesheet" href="styles.css?v=ic-chip-banners-restored">
+  <link rel="stylesheet" href="styles.css?v=contact-copy-phone">
   <script src="menu.js" defer></script>
+  <script src="copy-phone.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -65,7 +66,7 @@
           Welcome strongly motivated students who are interested in M.S. and Ph.D. courses<br>
           Feel free to contact about undergraduate research student<br>
           Please feel free to contact us at
-          <a href="mailto:ihpark@inha.ac.kr">
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ihpark%40inha.ac.kr" target="_blank" rel="noopener noreferrer">
           <strong>ihpark@inha.ac.kr</strong>
           </a>.
         </p>
@@ -245,7 +246,7 @@
     </section>
 
     
-    <!-- 연락처를 수정할 때 mailto: 뒤 주소와 화면에 보이는 주소를 함께 바꾸세요. -->
+    <!-- 연락처를 수정할 때 Gmail 링크의 to 값와 화면에 보이는 주소를 함께 바꾸세요. -->
     <section id="contact" class="container section" aria-labelledby="contact-title">
       <div class="contact-panel">
         <div class="home-contact-details">
@@ -257,8 +258,8 @@
               100 Inha-Ro, Michuhol-Gu, Incheon, 22212, South Korea
             </address>
             <p>
-              Tel.: <a href="tel:+82328607419">+82-32-860-7419</a><br>
-              E-mail: <a href="mailto:ihpark@inha.ac.kr">ihpark@inha.ac.kr</a>
+              Tel.: <button class="copy-phone" type="button" aria-label="Copy phone number +82-32-860-7419">+82-32-860-7419</button><br>
+              E-mail: <a class="contact-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ihpark%40inha.ac.kr" target="_blank" rel="noopener noreferrer">ihpark@inha.ac.kr</a>
             </p>
           </div>
           <iframe class="home-contact-map"
@@ -275,5 +276,6 @@
   <footer>
     <div class="container">Advanced Mixed-Signal Integrated Circuit Lab. · Inha University</div>
   </footer>
+  <div class="copy-notice" role="status" lang="ko"></div>
 </body>
 </html>

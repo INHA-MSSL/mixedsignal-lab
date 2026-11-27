@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Professor | AMSIC Lab.</title>
   <!-- styles.css는 모든 페이지의 디자인, menu.js는 드롭다운 닫기 동작을 담당합니다. -->
-  <link rel="stylesheet" href="styles.css?v=ic-chip-banners-restored">
+  <link rel="stylesheet" href="styles.css?v=professor-copy-fade">
   <script src="menu.js" defer></script>
+  <script src="copy-phone.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -92,7 +93,7 @@
             <div>
               <dt>Email</dt>
               <dd>
-                <a href="mailto:ihpark@inha.ac.kr">
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ihpark%40inha.ac.kr" target="_blank" rel="noopener noreferrer">
                   ihpark@inha.ac.kr
                 </a>
               </dd>
@@ -101,9 +102,9 @@
             <div>
               <dt>Tel</dt>
               <dd>
-                <a href="tel:+82328607419">
+                <button class="copy-phone" type="button" aria-label="Copy phone number +82-32-860-7419">
                   +82-32-860-7419
-                </a>
+                </button>
               </dd>
             </div>
           </dl>
@@ -253,5 +254,6 @@
   <footer>
     <div class="container">Advanced Mixed-Signal Integrated Circuit Lab. · Inha University</div>
   </footer>
+  <div class="copy-notice" role="status" lang="ko"></div>
 </body>
 </html>

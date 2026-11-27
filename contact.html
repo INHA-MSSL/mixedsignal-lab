@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | AMSIC Lab.</title>
   <!-- styles.css는 모든 페이지의 디자인, menu.js는 드롭다운 닫기 동작을 담당합니다. -->
-  <link rel="stylesheet" href="styles.css?v=ic-chip-banners-restored">
+  <link rel="stylesheet" href="styles.css?v=contact-copy-phone">
   <script src="menu.js" defer></script>
+  <script src="copy-phone.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -68,8 +69,8 @@
       <section class="entry" aria-labelledby="office-title">
         <h2 id="office-title">Office</h2>
         <p><strong>Address</strong> Room #805, Hi-Tech Center, 100 Inha-Ro, Michuhol-Gu, Incheon, 22212, South Korea</p>
-        <p><strong>Tel.</strong> <a href="tel:+82328607419">+82-32-860-7419</a></p>
-        <p><strong>E-mail</strong> <a href="mailto:ihpark@inha.ac.kr">ihpark@inha.ac.kr</a></p>
+        <p><strong>Tel.</strong> <button class="copy-phone" type="button" aria-label="Copy phone number +82-32-860-7419">+82-32-860-7419</button></p>
+        <p><strong>E-mail</strong> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ihpark%40inha.ac.kr" target="_blank" rel="noopener noreferrer">ihpark@inha.ac.kr</a></p>
       </section>
       <section class="entry" aria-labelledby="lab-title">
         <h2 id="lab-title">Laboratory</h2>
@@ -81,5 +82,6 @@
   <footer>
     <div class="container">Advanced Mixed-Signal Integrated Circuit Lab. · Inha University</div>
   </footer>
+  <div class="copy-notice" role="status" lang="ko"></div>
 </body>
 </html>
